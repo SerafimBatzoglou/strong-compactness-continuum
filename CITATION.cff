@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite Serafim Batzoglou as author, credit GPT 6.3 Astra in OpenAI Codex for the proof and formalization, and include the Git revision."
+title: "Ordinal bounds on the continuum above a strongly compact cardinal"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: "Batzoglou"
+    given-names: "Serafim"
+    orcid: "https://orcid.org/0009-0009-1513-8452"
+repository-code: "https://github.com/SerafimBatzoglou/strong-compactness-continuum"
+keywords:
+  - strong compactness
+  - cardinal arithmetic
+  - continuum function
+  - fine ultrafilters
+  - Lean
+abstract: >-
+  Lean 4 formalization of the propagation of ordinal bounds on the continuum
+  function from sufficiently large regular cardinals below a strongly compact
+  cardinal to all cardinals at or above it. GPT 6.3 Astra in OpenAI Codex
+  developed the mathematical arguments and formalization under the direction
+  of Serafim Batzoglou.
