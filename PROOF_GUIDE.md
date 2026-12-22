@@ -1,6 +1,6 @@
 # Lean verification of ordinal bounds on the continuum
 
-[Expanded theorem](Propagation/Statement.lean) · [Proof of the main theorem](Propagation/Main.lean) · [Verification record](VERIFICATION.md)
+[Manuscript](paper/main.pdf) · [Expanded theorem](Propagation/Statement.lean) · [Proof of the main theorem](Propagation/Main.lean) · [Verification record](VERIFICATION.md)
 
 ## What the theorem says
 
